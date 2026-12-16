@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ABOUT US|FRUITÉ SITE</title>
+  <meta name="description" content="FRUITÉ fruity eau de parfum in 15 ml travel sizes, sold from vending machines."/>
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Mogra&display=swap" rel="stylesheet" />
+  <link rel="icon" href="images/logo-fruite.jpeg" />
+</head>
+<body>
+
+<!-- NAVIGATION: eight main pages, cart and login -->
+<a class="skip" href="#main">Skip to content</a>
+<nav class="navbar">
+  <div class="logo-brand">
+      <img src="images/logo-fruite.jpeg">
+  </div>
+  <a class="logo" href="index.html">FRUITÉ</a>
+  <div class="topnav">
+    <a href="index.html">Home</a>
+    <a class="active" href="about.html">About</a>
+    <a href="collection.html">Collection</a>
+    <a href="product.html">Details</a>
+    <a href="how-to-use.html">How to use</a>
+    <a href="locations.html">Locations</a>
+    <a href="contact.html">Contact</a>
+    <a href="faq.html">FAQ</a>
+    <button class="nav-btn" id="cartBtn">Cart (<span id="cartCount">0</span>)</button>
+    <button class="nav-btn" id="loginBtn">Log in</button>
+  </div>
+</nav>
+
+<!-- MAIN CONTENT: About us page -->
+<main id="main" class="w3-animate-opacity">
+  <header class="title-text">
+    <h1>ABOUT US</h1>
+  </header>
+
+  <p class="lead">FRUITÉ began as a group of four students who wondered why buying perfume still meant a trip to a counter and a price tag that made trying something new feel risky.</p>
+  
+  <h2 class="sec">Our story</h2>
+  <div class="box">
+    <p>We designed a range of six fruity flavours eau de parfums in a small 15 ml size, and a vending machine to sell them. Our machines sit where people already spend their time which is malls, campuses and airports.</p>
+    <p>Our goal is simple. Make good fragrance easy to find, easy to try and easy to afford.</p>
+  </div>
+  
+  <h2 class="sec">Mission, vision and values</h2>
+  <div class="card-container">
+    <div class="content">
+      <h3>Mission</h3>
+      <p>To make fruity, high-quality fragrance easy to find, easy to try and easy to afford.</p>
+    </div>
+
+    <div class="content">
+      <h3>Vision</h3>
+      <p>To be the most loved grab-and-go perfume brand in Malaysia.</p>
+    </div>
+
+    <div class="content">
+      <h3>Values</h3>
+      <p>Happy, fresh, fun, honest and easy.</p>
+    </div>
+  </div>
+  
+  <h2 class="sec">Company research</h2>
+  <div class="tabs">
+    <div class="tab-bar" role="tablist">
+      <button class="experience-btn tab-btn on" role="tab" aria-selected="true" data-t="a1">Company profile</button>
+      <button class="experience-btn tab-btn" role="tab" aria-selected="false" data-t="a2">Branding</button>
+      <button class="experience-btn tab-btn" role="tab" aria-selected="false" data-t="a3">Target audience</button>
+      <button class="experience-btn tab-btn" role="tab" aria-selected="false" data-t="a4">Competitors</button>
+      <button class="experience-btn tab-btn" role="tab" aria-selected="false" data-t="a5">SWOT</button>
+      <button class="experience-btn tab-btn" role="tab" aria-selected="false" data-t="a6">Online presence</button>
+    </div>
+    
+    <div class="tab-panel" id="a1" style="display: block">
+      <table>
+        <thead>
+          <tr>
+            <th>Item</th>
+            <th>Details</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Company name</td>
+            <td>FRUITÉ</td>
+          </tr>
+          <tr>
+            <td>What we do</td>
+            <td>Fruity eau de parfum sold from vending machines</td>
+          </tr>
+          <tr>
+            <td>Founded</td>
+            <td>2026, by a Haziq, Nurin, Raihanah and 'Uzair</td>
+          </tr>
+          <tr>
+            <td>Products</td>
+            <td>Six flavours, 15 ml each, RM 35 each</td>
+          </tr>
+          <tr>
+            <td>Where we sell</td>
+            <td>Malls, a campus and an airport (10 machines)</td>
+          </tr>
+          <tr>
+            <td>Business size</td>
+            <td>Medium-sized fragrance brand</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    
+    <div class="tab-panel" id="a2">
+      <ul class="custom-list">
+        <li><b>Name:</b> "Fruité" is French for "fruity". It is short, easy to say and easy to remember.</li>
+        <li><b>Colours:</b> soft lilac and purple for a calm, premium feel. Each flavour also has its own fruit colour.</li>
+        <li><b>Typography:</b> the Mogra font for the logo and titles gives a playful look, and Arial keeps the text easy to read.</li>
+        <li><b>Images:</b> bright photos of each bottle with its fruit.</li>
+        <li><b>Tone of voice:</b> friendly, cheerful and simple.</li>
+        <li><b>Brand promise:</b> fruity perfume, ready when you need it.</li>
+      </ul>
+    </div>
+
+    <div class="tab-panel" id="a3">
+      <ul class="custom-list">
+        <li><b>Main audience:</b> students and young adults aged 16 to 30 who like light, fruity scents.</li>
+        <li><b>Second audience:</b> young professionals and travellers who want a quick travel-size buy.</li>
+        <li><b>What they need:</b> a low price, a small size, a chance to try something new, and no pressurefrom sales staff.</li>
+        <li><b>How they shop:</b> on their phones, with QR codes and e-wallets, and often in malls.</li>
+      </ul>
+    </div>
+
+    <div class="tab-panel" id="a4">
+      <table>
+        <thead>
+          <tr>
+            <th>Competitor</th>
+            <th>Strengths</th>
+            <th>Weaknesses</th>
+            <th>How FRUITÉ is different</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Department-store perfume counters</td>
+            <td>Wide choice, famous names, staff advice</td>
+            <td>High prices, large bottles, sales pressure</td>
+            <td>Small RM 35 bottles and no waiting</td>
+          </tr>
+          <tr>
+            <td>Mall fragrance shops</td>
+            <td>Many scents, can test in person</td>
+            <td>Need a shop visit during opening hours</td>
+            <td>Machines in corridors, open as long as the building</td>
+          </tr>
+          <tr>
+            <td>Online perfume sellers</td>
+            <td>Convenient, large range</td>
+            <td>Cannot smell first, delivery wait</td>
+            <td>Pick up straight away from a machine</td>
+          </tr>
+          <tr>
+            <td>Drugstore body mists</td>
+            <td>Cheap and easy to find</td>
+            <td>Lighter scent, shorter lasting</td>
+            <td>Eau de parfum that lasts up to 8 hours</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    
+    <div class="tab-panel" id="a5">
+      <div class="card-container">
+        <div class="content">
+          <h3>Strengths</h3>
+          <ul>
+            <li>Low price</li>
+            <li>Small, easy-to-carry size</li>
+            <li>Six clear flavours</li>
+            <li>Open whenever the building is</li>
+          </ul>
+        </div>
+
+        <div class="content">
+          <h3>Weaknesses</h3>
+          <ul>
+            <li>Only six flavours</li>
+            <li>New brand, few people know it</li>
+            <li>Machines need regular restocking</li>
+          </ul>
+        </div>
+
+        <div class="content">
+          <h3>Opportunities</h3>
+          <ul>
+            <li>More malls and campuses</li>
+            <li>Airport travel retail</li>
+            <li>Seasonal flavours</li>
+          </ul>
+        </div>
+
+        <div class="content">
+          <h3>Threats</h3>
+          <ul>
+            <li>Established perfume brands</li>
+            <li>Copycat vending machines</li>
+            <li>Machine breakdowns</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    
+    <div class="tab-panel" id="a6">
+      <ul class="custom-list">
+        <li><b>Strengths:</b> a clear, mobile-friendly website with product details, a location search and a guestbook.</li>
+        <li><b>Weaknesses:</b> a new brand with no social media accounts and no online shop yet.</li>
+        <li><b>Improvements:</b> add social media pages, customer reviews and online ordering with machine pickup.</li>
+      </ul>
+    </div>
+  </div>
+  
+  <h2 class="sec">Our journey</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Date</th>
+        <th>Milestone</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>September 2026</td>
+        <td>Idea and market research</td>
+      </tr>
+      <tr>
+        <td>October 2026</td>
+        <td>First machine design</td>
+      </tr>
+      <tr>
+        <td>November 2026</td>
+        <td>Six fruity flavours chosen</td>
+      </tr>
+      <tr>
+        <td>December 2026</td>
+        <td>Website launched</td>
+      </tr>
+    </tbody>
+  </table>
+  
+  <h2 class="sec">Meet the team</h2>
+  <div class="card-container">
+    <div class="content">
+      <img class="avatar" src="images/haziq.jpeg" alt="Photo of Member 1" />
+      <h3>Haziq</h3>
+      <p>Group leader and project manager</p>
+      <a href="mailto:member1@student.uitm.edu.my">Haziq@student.uitm.edu.my</a>
+    </div>
+
+    <div class="content">
+      <img class="avatar" src="images/nurin.jpeg" alt="Photo of Member 2" />
+      <h3>Nurin</h3>
+      <p>HTML and CSS developer</p>
+      <a href="mailto:member2@student.uitm.edu.my">Nurin@student.uitm.edu.my</a>
+    </div>
+    
+    <div class="content">
+      <img class="avatar" src="images/raihanah.jpeg" alt="Photo of Member 3" />
+      <h3>Raihanah</h3>
+      <p>Content writer and researcher</p>
+      <a href="mailto:member3@student.uitm.edu.my">Raihanah@student.uitm.edu.my</a>
+    </div>
+    
+    <div class="content">
+      <img class="avatar" src="images/uzair.jpeg" alt="Photo of Member 4" />
+      <h3>'Uzair</h3>
+      <p>Tester and hosting lead</p>
+      <a href="mailto:member4@student.uitm.edu.my">Uzair@student.uitm.edu.my</a>
+    </div>
+  </div>
+  
+  <h2 class="sec">Roles and responsibilities</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Member</th>
+        <th>Role</th>
+        <th>Responsibilities</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Haziq</td>
+        <td>Group leader and project manager</td>
+        <td>Coordinates the team, sets deadlines, builds the Home and About pages, submits the final work</td>
+      </tr>
+      <tr>
+        <td>Nurin</td>
+        <td>HTML and CSS developer</td>
+        <td>Builds the Collection and Product Details pages and the main stylesheet</td>
+      </tr>
+      <tr>
+        <td>Raihanah</td>
+        <td>Content writer and researcher</td>
+        <td>Writes the How to Use, Locations and FAQ pages, and the company research and report</td>
+      </tr>
+      <tr>
+        <td>'Uzair</td>
+        <td>Tester and hosting lead</td>
+        <td>Builds the Contact and Login pages, tests links and images, hosts the site on GitHub</td>
+      </tr>
+    </tbody>
+  </table>
+</main>
+
+<div class="modal" id="cartModal">
+  <div class="modal-box">
+    <span class="close">&times;</span>
+    <h2>Your cart</h2>
+    <table style="width: 100%">
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th>Qty</th>
+          <th>Price</th>
+        </tr>
+      </thead>
+      <tbody id="cartBody"></tbody>
+    </table>
+    
+    <p id="cartTotal"></p>
+    <button class="experience-btn small" id="checkout">Check out</button>
+    <button class="experience-btn small" id="clearCart">Empty cart</button>
+  </div>
+</div>
+    
+<!-- FOOTER: team, contact, dates and accessibility links -->
+<footer>
+  <p>© 2026 Made Original by Group Fruite'</p>
+  <p>Team: Haziq, Nurin, Raihanah, 'Uzair</p>
+  <p>Contact: <a href="mailto:fruite@gmail.com">fruite@gmail.com</a> · <a href="sitemap.html">Site map</a></p>
+  <p>Created: <time datetime="2026-12-12">12 December 2026</time></p>
+  <p>Last updated: <time datetime="2026-12-1">16 December 2026</time></p>
+  <p><button class="nav-btn" id="plainBtn">Simple view</button></p>
+</footer>
+
+<!-- jQuery from CDN, then main features (script.js) and jQuery effects (effects.js) -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+<script src="effects.js"></script>
+
+</body>
+</html>

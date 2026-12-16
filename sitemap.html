@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ABOUT US|FRUITÉ SITE</title>
+  <meta name="description" content="FRUITÉ fruity eau de parfum in 15 ml travel sizes, sold from vending machines."/>
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Mogra&display=swap" rel="stylesheet" />
+  <link rel="icon" href="images/logo-fruite.jpeg" />
+</head>
+<body>
+
+<!-- NAVIGATION: eight main pages, cart and login -->
+<a class="skip" href="#main">Skip to content</a>
+<nav class="navbar">
+  <div class="logo-brand">
+      <img src="images/logo-fruite.jpeg">
+  </div>
+  <a class="logo" href="index.html">FRUITÉ</a>
+  <div class="topnav">
+    <a class="active" href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="collection.html">Collection</a>
+    <a href="product.html">Details</a>
+    <a href="how-to-use.html">How to use</a>
+    <a href="locations.html">Locations</a>
+    <a href="contact.html">Contact</a>
+    <a href="faq.html">FAQ</a>
+    <button class="nav-btn" id="cartBtn">Cart (<span id="cartCount">0</span>)</button>
+    <button class="nav-btn" id="loginBtn">Log in</button>
+  </div>
+</nav>
+
+<!-- MAIN CONTENT: Site map page -->
+<main id="main" class="w3-animate-opacity">
+  <header class="title-text">
+    <h1>SITE MAP</h1>
+  </header>
+
+  <ul class="custom-list">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About us</a></li>
+    <li><a href="collection.html">Our collection</a></li>
+    <li><a href="product.html">Product details</a></li>
+    <li><a href="how-to-use.html">How to use the vending machine</a></li>
+    <li><a href="locations.html">Vending machine locations</a></li>
+    <li><a href="contact.html">Contact us</a></li>
+    <li><a href="faq.html">FAQ and helpful links</a></li>
+    <li><a href="login.html">Log in</a></li>
+  </ul>
+</main>
+
+<div class="modal" id="cartModal">
+  <div class="modal-box">
+    <span class="close">&times;</span>
+    <h2>Your cart</h2>
+    <table style="width: 100%">
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th>Qty</th>
+          <th>Price</th>
+        </tr>
+      </thead>
+      <tbody id="cartBody"></tbody>
+    </table>
+    
+    <p id="cartTotal"></p>
+    <button class="experience-btn small" id="checkout">Check out</button>
+    <button class="experience-btn small" id="clearCart">Empty cart</button>
+  </div>
+</div>
+    
+<!-- FOOTER: team, contact, dates and accessibility links -->
+<footer>
+  <p>© 2026 Made Original by Group Fruite'</p>
+  <p>Team: Haziq, Nurin, Raihanah, 'Uzair</p>
+  <p>Contact: <a href="mailto:fruite@gmail.com">fruite@gmail.com</a> · <a href="sitemap.html">Site map</a></p>
+  <p>Created: <time datetime="2026-12-12">12 December 2026</time></p>
+  <p>Last updated: <time datetime="2026-12-16">16 December 2026</time></p>
+  <p><button class="nav-btn" id="plainBtn">Simple view</button></p>
+</footer>
+
+<!-- jQuery from CDN, then main features (script.js) and jQuery effects (effects.js) -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+<script src="effects.js"></script>
+
+</body>
+</html>

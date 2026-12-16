@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ABOUT US|FRUITÉ SITE</title>
+  <meta name="description" content="FRUITÉ fruity eau de parfum in 15 ml travel sizes, sold from vending machines."/>
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Mogra&display=swap" rel="stylesheet" />
+  <link rel="icon" href="images/logo-fruite.jpeg" />
+</head>
+<body>
+
+<!-- NAVIGATION: eight main pages, cart and login -->
+<a class="skip" href="#main">Skip to content</a>
+<nav class="navbar">
+  <div class="logo-brand">
+      <img src="images/logo-fruite.jpeg">
+  </div>
+  <a class="logo" href="index.html">FRUITÉ</a>
+  <div class="topnav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="collection.html">Collection</a>
+    <a class="active" href="product.html">Details</a>
+    <a href="how-to-use.html">How to use</a>
+    <a href="locations.html">Locations</a>
+    <a href="contact.html">Contact</a>
+    <a href="faq.html">FAQ</a>
+    <button class="nav-btn" id="cartBtn">Cart (<span id="cartCount">0</span>)</button>
+    <button class="nav-btn" id="loginBtn">Log in</button>
+  </div>
+</nav>
+
+<!-- MAIN CONTENT: Product details page -->
+<main id="main" class="w3-animate-opacity">
+  <header class="title-text">
+    <h1>PRODUCT DETAILS</h1>
+  </header>
+
+  <p class="lead">Choose a flavour to see its size, price, fragrance notes and description.</p>
+  <!-- Six tabs, one per flavour. Tab switching is done in script.js -->
+  <div class="tabs" id="pd">
+    <div class="tab-bar" role="tablist">
+      <button class="experience-btn tab-btn on" role="tab" aria-selected="true" data-t="pt1">Strawberry Bliss</button>
+      <button class="experience-btn tab-btn" role="tab" aria-selected="false" data-t="pt2">Blueberry Dream</button>
+      <button class="experience-btn tab-btn" role="tab" aria-selected="false" data-t="pt3">Mango Tango</button>
+      <button class="experience-btn tab-btn" role="tab" aria-selected="false" data-t="pt4">Peach Bloom</button>
+      <button class="experience-btn tab-btn" role="tab" aria-selected="false" data-t="pt5">Grape Escape</button>
+      <button class="experience-btn tab-btn" role="tab" aria-selected="false" data-t="pt6">Watermelon Fresh</button>
+    </div>
+    
+    <!-- Flavour 1: Strawberry Bliss -->
+    <div class="tab-panel" id="pt1" style="display: block">
+      <div class="prod">
+        <img src="images/strawberry-bliss.jpg" alt="Strawberry Bliss perfume bottle" />
+        <div>
+          <h3>Strawberry Bliss</h3>
+          <p>A cheerful, juicy scent that opens with sweet strawberries and berries and settles into a soft vanilla and musk finish.</p>
+          <table class="specs">
+            <tbody>
+              <tr>
+                <th scope="row">Size</th>
+                <td>15 ml (0.5 fl. oz.) travel size</td>
+              </tr>
+              <tr>
+                <th scope="row">Price</th>
+                <td>RM 35</td>
+              </tr>
+              <tr>
+                <th scope="row">Type</th>
+                <td>Eau de parfum, fruity fragrance</td>
+              </tr>
+              <tr>
+                <th scope="row">Lasts</th>
+                <td>Up to 8 hours</td>
+              </tr>
+              <tr>
+                <th scope="row">Top notes</th>
+                <td>Sweet strawberry and fresh berries</td>
+              </tr>
+              <tr>
+                <th scope="row">Heart notes</th>
+                <td>Strawberry blossom and soft rose</td>
+              </tr>
+              <tr>
+                <th scope="row">Base notes</th>
+                <td>Sweet vanilla and subtle musk</td>
+              </tr>
+              <tr>
+                <th scope="row">Mood</th>
+                <td>Sweet, refreshing and joyful</td>
+              </tr>
+            </tbody>
+          </table>
+          <button class="experience-btn" onclick="addCart(1)">Add to cart</button>
+        </div>
+      </div>
+
+      <figure>
+        <img class="sheet" src="images/strawberry-bliss-sheet.jpeg" alt="Product sheet for FRUITÉ Strawberry Bliss showing scent profile and key benefits"/>
+        <figcaption class="cap">Product sheet: Strawberry Bliss</figcaption>
+      </figure>
+    </div>
+    
+    <!-- Flavour 2: Blueberry Dream -->
+    <div class="tab-panel" id="pt2" style="display: none">
+      <div class="prod">
+        <img src="images/blueberry-dream.jpg" alt="Blueberry Dream perfume bottle" />
+        <div>
+          <h3>Blueberry Dream</h3>
+          <p>A calming, sweet fragrance that mixes blueberry and blackcurrant with soft violet and creamy vanilla.</p>
+          <table class="specs">
+            <tbody>
+              <tr>
+                <th scope="row">Size</th>
+                <td>15 ml (0.5 fl. oz.) travel size</td>
+              </tr>
+              <tr>
+                <th scope="row">Price</th>
+                <td>RM 35</td>
+              </tr>
+              <tr>
+                <th scope="row">Type</th>
+                <td>Eau de parfum, fruity fragrance</td>
+              </tr>
+              <tr>
+                <th scope="row">Lasts</th>
+                <td>Up to 8 hours</td>
+              </tr>
+              <tr>
+                <th scope="row">Top notes</th>
+                <td>Sweet blueberry and fresh blackcurrant</td>
+              </tr>
+              <tr>
+                <th scope="row">Heart notes</th>
+                <td>Soft violet and jasmine petals</td>
+              </tr>
+              <tr>
+                <th scope="row">Base notes</th>
+                <td>Creamy vanilla and white musk</td>
+              </tr>
+              <tr>
+                <th scope="row">Mood</th>
+                <td>Calming, sweet and enchanting</td>
+              </tr>
+            </tbody>
+          </table>
+          <button class="experience-btn" onclick="addCart(2)">Add to cart</button>
+        </div>
+      </div>
+      
+      <figure>
+        <img class="sheet" src="images/blueberry-dream-sheet.jpeg" alt="Product sheet for FRUITÉ Blueberry Dream showing scent profile and key benefits"/>
+        <figcaption class="cap">Product sheet: Blueberry Dream</figcaption>
+      </figure>
+    </div>
+    
+    <!-- Flavour 3: Mango Tango -->
+    <div class="tab-panel" id="pt3" style="display: none">
+      <div class="prod">
+        <img src="images/mango-tango.jpg" alt="Mango Tango perfume bottle" />
+        <div>
+          <h3>Mango Tango</h3>
+          <p>An exotic, sunny scent of ripe mango and passion fruit, warmed by amber and creamy coconut.</p>
+          <table class="specs">
+            <tbody>
+              <tr>
+                <th scope="row">Size</th>
+                <td>15 ml (0.5 fl. oz.) travel size</td>
+              </tr>
+              <tr>
+                <th scope="row">Price</th>
+                <td>RM 35</td>
+              </tr>
+              <tr>
+                <th scope="row">Type</th>
+                <td>Eau de parfum, fruity fragrance</td>
+              </tr>
+              <tr>
+                <th scope="row">Lasts</th>
+                <td>Up to 8 hours</td>
+              </tr>
+              <tr>
+                <th scope="row">Top notes</th>
+                <td>Ripe mango and tropical nectar</td>
+              </tr>
+              <tr>
+                <th scope="row">Heart notes</th>
+                <td>Passion fruit and frangipani blossom</td>
+              </tr>
+              <tr>
+                <th scope="row">Base notes</th>
+                <td>Soft amber and creamy coconut</td>
+              </tr>
+              <tr>
+                <th scope="row">Mood</th>
+                <td>Exotic, joyful and energetic</td>
+              </tr>
+            </tbody>
+          </table>
+          <button class="experience-btn" onclick="addCart(3)">Add to cart</button>
+        </div>
+      </div>
+        
+      <figure>
+        <img class="sheet" src="images/mango-tango-sheet.jpeg" alt="Product sheet for FRUITÉ Mango Tango showing scent profile and key benefits"/>
+        <figcaption class="cap">Product sheet: Mango Tango</figcaption>
+      </figure>
+    </div>
+        
+    <!-- Flavour 4: Peach Bloom -->
+    <div class="tab-panel" id="pt4" style="display: none">
+      <div class="prod">
+        <img src="images/peach-bloom.jpg" alt="Peach Bloom perfume bottle" />
+        <div>
+          <h3>Peach Bloom</h3>
+          <p>A soft and romantic scent of fresh peach and apricot with white jasmine and a touch of honey.</p>
+          <table class="specs">
+            <tbody>
+              <tr>
+                <th scope="row">Size</th>
+                <td>15 ml (0.5 fl. oz.) travel size</td>
+              </tr>
+              <tr>
+                <th scope="row">Price</th>
+                <td>RM 35</td>
+              </tr>
+              <tr>
+                <th scope="row">Type</th>
+                <td>Eau de parfum, fruity fragrance</td>
+              </tr>
+              <tr>
+                <th scope="row">Lasts</th>
+                <td>Up to 8 hours</td>
+              </tr>
+              <tr>
+                <th scope="row">Top notes</th>
+                <td>Fresh peach and sweet apricot</td>
+              </tr>
+              <tr>
+                <th scope="row">Heart notes</th>
+                <td>Peach blossom and white jasmine</td>
+              </tr>
+              <tr>
+                <th scope="row">Base notes</th>
+                <td>Soft honey and white musk</td>
+              </tr>
+              <tr>
+                <th scope="row">Mood</th>
+                <td>Soft, refreshing and romantic</td>
+              </tr>
+            </tbody>
+          </table>
+          <button class="experience-btn" onclick="addCart(4)">Add to cart</button>
+        </div>
+      </div>
+
+      <figure>
+        <img class="sheet" src="images/peach-bloom-sheet.jpeg" alt="Product sheet for FRUITÉ Peach Bloom showing scent profile and key benefits"/>
+        <figcaption class="cap">Product sheet: Peach Bloom</figcaption>
+      </figure>
+    </div>
+    
+    <!-- Flavour 5: Grape Escape -->
+    <div class="tab-panel" id="pt5" style="display: none">
+      <div class="prod">
+        <img src="images/grape-escape.jpg" alt="Grape Escape perfume bottle" />
+        <div>
+          <h3>Grape Escape</h3>
+          <p>A fresh yet luxurious scent of sweet Kyoho grape and blackberry, finished with warm amber.</p>
+          <table class="specs">
+            <tbody>
+              <tr>
+                <th scope="row">Size</th>
+                <td>15 ml (0.5 fl. oz.) travel size</td>
+              </tr>
+              <tr>
+                <th scope="row">Price</th>
+                <td>RM 35</td>
+              </tr>
+              <tr>
+                <th scope="row">Type</th>
+                <td>Eau de parfum, fruity fragrance</td>
+              </tr>
+              <tr>
+                <th scope="row">Lasts</th>
+                <td>Up to 8 hours</td>
+              </tr>
+              <tr>
+                <th scope="row">Top notes</th>
+                <td>Sweet Kyoho grape and blackberry</td>
+              </tr>
+              <tr>
+                <th scope="row">Heart notes</th>
+                <td>Violet blossom and soft rose</td>
+              </tr>
+              <tr>
+                <th scope="row">Base notes</th>
+                <td>Warm amber and sweet musk</td>
+              </tr>
+              <tr>
+                <th scope="row">Mood</th>
+                <td>Fresh, luxurious and alluring</td>
+              </tr>
+            </tbody>
+          </table>
+          <button class="experience-btn" onclick="addCart(5)">Add to cart</button>
+        </div>
+      </div>
+      
+      <figure>
+        <img class="sheet" src="images/grape-escape-sheet.jpeg" alt="Product sheet for FRUITÉ Grape Escape showing scent profile and key benefits"/>
+        <figcaption class="cap">Product sheet: Grape Escape</figcaption>
+      </figure>
+    </div>
+        
+    <!-- Flavour 6: Watermelon Fresh -->
+    <div class="tab-panel" id="pt6" style="display: none">
+      <div class="prod">
+        <img src="images/watermelon-fresh.jpg" alt="Watermelon Fresh perfume bottle" />
+        <div>
+          <h3>Watermelon Fresh</h3>
+          <p>A super fresh, cool and breezy scent of watermelon and cucumber with coconut water and canesugar.</p>
+          <table class="specs">
+            <tbody>
+              <tr>
+                <th scope="row">Size</th>
+                <td>15 ml (0.5 fl. oz.) travel size</td>
+              </tr>
+              <tr>
+                <th scope="row">Price</th>
+                <td>RM 35</td>
+              </tr>
+              <tr>
+                <th scope="row">Type</th>
+                <td>Eau de parfum, fruity fragrance</td>
+              </tr>
+              <tr>
+                <th scope="row">Lasts</th>
+                <td>Up to 8 hours</td>
+              </tr>
+              <tr>
+                <th scope="row">Top notes</th>
+                <td>Fresh watermelon and crisp cucumber</td>
+              </tr>
+              <tr>
+                <th scope="row">Heart notes</th>
+                <td>Coconut water and lotus blossom</td>
+              </tr>
+              <tr>
+                <th scope="row">Base notes</th>
+                <td>Soft musk and cane sugar</td>
+              </tr>
+              <tr>
+                <th scope="row">Mood</th>
+                <td>Super fresh, cool and breezy</td>
+              </tr>
+            </tbody>
+          </table>
+          <button class="experience-btn" onclick="addCart(6)">Add to cart</button>
+        </div>
+      </div>
+
+      <figure>
+        <img class="sheet" src="images/watermelon-fresh-sheet.jpeg" alt="Product sheet for FRUITÉ Watermelon Fresh showing scent profile and key benefits"/>
+        <figcaption class="cap">Product sheet: Watermelon Fresh</figcaption>
+      </figure>
+    </div>
+  </div>
+</main>
+
+<div class="modal" id="cartModal">
+  <div class="modal-box">
+    <span class="close">&times;</span>
+    <h2>Your cart</h2>
+    <table style="width: 100%">
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th>Qty</th>
+          <th>Price</th>
+        </tr>
+      </thead>
+      <tbody id="cartBody"></tbody>
+    </table>
+    
+    <p id="cartTotal"></p>
+    <button class="experience-btn small" id="checkout">Check out</button>
+    <button class="experience-btn small" id="clearCart">Empty cart</button>
+  </div>
+</div>
+    
+<!-- FOOTER: team, contact, dates and accessibility links -->
+<footer>
+  <p>© 2026 Made Original by Group Fruite'</p>
+  <p>Team: Haziq, Nurin, Raihanah, 'Uzair</p>
+  <p>Contact: <a href="mailto:fruite@gmail.com">fruite@gmail.com</a> · <a href="sitemap.html">Site map</a></p>
+  <p>Created: <time datetime="2026-12-12">12 December 2026</time></p>
+  <p>Last updated: <time datetime="2026-12-16">16 December 2026</time></p>
+  <p><button class="nav-btn" id="plainBtn">Simple view</button></p>
+</footer>
+
+<!-- jQuery from CDN, then main features (script.js) and jQuery effects (effects.js) -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+<script src="effects.js"></script>
+
+</body>
+</html>

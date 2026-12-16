@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ABOUT US|FRUITÉ SITE</title>
+  <meta name="description" content="FRUITÉ fruity eau de parfum in 15 ml travel sizes, sold from vending machines."/>
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Mogra&display=swap" rel="stylesheet" />
+  <link rel="icon" href="images/logo-fruite.jpeg" />
+</head>
+<body>
+
+<!-- NAVIGATION: eight main pages, cart and login -->
+<a class="skip" href="#main">Skip to content</a>
+<nav class="navbar">
+  <div class="logo-brand">
+      <img src="images/logo-fruite.jpeg">
+  </div>
+  <a class="logo" href="index.html">FRUITÉ</a>
+  <div class="topnav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="collection.html">Collection</a>
+    <a href="product.html">Details</a>
+    <a class="active" href="how-to-use.html">How to use</a>
+    <a href="locations.html">Locations</a>
+    <a href="contact.html">Contact</a>
+    <a href="faq.html">FAQ</a>
+    <button class="nav-btn" id="cartBtn">Cart (<span id="cartCount">0</span>)</button>
+    <button class="nav-btn" id="loginBtn">Log in</button>
+  </div>
+</nav>
+
+<!-- MAIN CONTENT: How to use the vending machine page -->
+<main id="main" class="w3-animate-opacity">
+  <header class="title-text">
+    <h1>HOW TO USE THE VENDING MACHINE</h1>
+  </header>
+
+  <div class="box step">
+    <b>1</b>
+    <p>Choose your flavour on the touch screen or from the shelf.</p>
+  </div>
+
+  <div class="box step">
+    <b>2</b>
+    <p>Pay by card, QR code or e-wallet.</p>
+  </div>
+      
+  <div class="box step">
+    <b>3</b>
+    <p>Collect your 15 ml bottle from the tray.</p>
+  </div>
+  
+  <div class="box step">
+    <b>4</b>
+    <p>Hold it about 15 cm from your skin and spray on your wrists and neck.</p>
+  </div>
+      
+  <h2 class="sec">Good to know</h2>
+  <div class="tabs">
+    <div class="tab-bar" role="tablist">
+      <button class="experience-btn tab-btn on" role="tab" aria-selected="true" data-t="t1">Payment</button>
+      <button class="experience-btn tab-btn" role="tab" aria-selected="false" data-t="t2">Machine problems</button>
+      <button class="experience-btn tab-btn" role="tab" aria-selected="false" data-t="t3">Care for your bottle</button>
+    </div>
+    
+    <div class="tab-panel" id="t1" style="display: block">
+      <p>Cards, QR codes and major e-wallets are accepted. The machine does not take cash.</p>
+    </div>
+        
+    <div class="tab-panel" id="t2">
+      <p>If the machine does not give you a bottle after payment, take a photo of the machine screen and contact us within 7 days.</p>
+    </div>
+
+    <div class="tab-panel" id="t3">
+      <p>Keep your bottle away from direct sunlight and heat. The glass is sturdy, but avoid dropping it.</p>
+    </div>
+  </div>
+  
+  <h2 class="sec">Watch the machine in action</h2>
+  <div class="video-box">
+    <video controls>
+      <source src="video .mp4" type="video/mp4" />
+      Your browser cannot play this video.
+    </video>
+  </div>
+</main>
+
+<div class="modal" id="cartModal">
+  <div class="modal-box">
+    <span class="close">&times;</span>
+    <h2>Your cart</h2>
+    <table style="width: 100%">
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th>Qty</th>
+          <th>Price</th>
+        </tr>
+      </thead>
+      <tbody id="cartBody"></tbody>
+    </table>
+    
+    <p id="cartTotal"></p>
+    <button class="experience-btn small" id="checkout">Check out</button>
+    <button class="experience-btn small" id="clearCart">Empty cart</button>
+  </div>
+</div>
+    
+<!-- FOOTER: team, contact, dates and accessibility links -->
+<footer>
+  <p>© 2026 Made Original by Group Fruite'</p>
+  <p>Team: Haziq, Nurin, Raihanah, 'Uzair</p>
+  <p>Contact: <a href="mailto:fruite@gmail.com">fruite@gmail.com</a> · <a href="sitemap.html">Site map</a></p>
+  <p>Created: <time datetime="2026-12-12">12 December 2026</time></p>
+  <p>Last updated: <time datetime="2026-12-16">16 December 2026</time></p>
+  <p><button class="nav-btn" id="plainBtn">Simple view</button></p>
+</footer>
+
+<!-- jQuery from CDN, then main features (script.js) and jQuery effects (effects.js) -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+<script src="effects.js"></script>
+
+</body>
+</html>
