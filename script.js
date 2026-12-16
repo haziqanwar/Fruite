@@ -354,7 +354,7 @@ if (qs("#gb")) {
 }
 
  /* Leave-us-a-message form: sends the buyer's question to the admin's email using FormSubmit.co */
-  var ADMIN_EMAIL = "YOUR-ADMIN-EMAIL@gmail.com"; /* CHANGE THIS to the admin's real email address */
+  var ADMIN_EMAIL = "adminfruite@gmail.com";
 
   document.getElementById("msgForm").addEventListener("submit", function (e) {
     e.preventDefault();
