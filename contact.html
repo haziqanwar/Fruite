@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>CONTACT|FRUITÉ SITE</title>
+  <title>CONTACT US|FRUITÉ SITE</title>
   <meta name="description" content="FRUITÉ fruity eau de parfum in 15 ml travel sizes, sold from vending machines."/>
   <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css" />
   <link rel="stylesheet" href="style.css" />
@@ -65,6 +65,26 @@
     </div>
   </div>
     
+  <div class="box">
+    <h3>Leave us a message</h3>
+    <p>Have a question about a flavour, the price or a machine? Send it here and our team will reply by email.</p>
+    <form id="msgForm" novalidate>
+      <label for="mn">Your name</label><input id="mn" name="name" />
+      <label for="me">Your email</label><input id="me" name="email" type="email" />
+      <label for="ms">Topic</label>
+      <select id="ms" name="topic">
+        <option>Question about a flavour</option>
+        <option>Price or payment</option>
+        <option>Machine problem</option>
+        <option>Hosting a machine in my building</option>
+        <option>Other</option>
+      </select>
+      <label for="mm">Your message</label><textarea id="mm" name="message" rows="5"></textarea>
+      <p class="err" id="merr"></p>
+      <button class="experience-btn">Send message</button>
+    </form>
+  </div>
+
   <div class="box">
     <h3>Get in touch</h3>
     <ul class="custom-list">
@@ -133,6 +153,7 @@
 <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
 <script src="script.js"></script>
 <script src="effects.js"></script>
+<script src="music.js"></script>
 
 </body>
 </html>
