@@ -161,7 +161,7 @@ if (qs("#loginForm")) {
     const em = qs("#le").value.trim(),
       pw = qs("#lp").value;
     if (!/^\S+@\S+\.\S+$/.test(em) || pw.length < 6) {
-      qs("#lerr").textContent = "Enter a valid email and a password with at least 6 characters.";
+      qs("#lerr").textContent = "Enter any valid email (*****@gmail.com) and any password with at least 6 characters.";
       return;
     }
     user = em;
