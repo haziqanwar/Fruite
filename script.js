@@ -352,3 +352,50 @@ if (qs("#gb")) {
     toast("Thanks! Your message is on the guestbook.");
   };
 }
+
+ /* Leave-us-a-message form: sends the buyer's question to the admin's email using FormSubmit.co */
+  var ADMIN_EMAIL = "YOUR-ADMIN-EMAIL@gmail.com"; /* CHANGE THIS to the admin's real email address */
+
+  document.getElementById("msgForm").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var name = document.getElementById("mn").value.trim();
+    var email = document.getElementById("me").value.trim();
+    var topic = document.getElementById("ms").value;
+    var message = document.getElementById("mm").value.trim();
+    var err = document.getElementById("merr");
+
+    if (!name || !/^\S+@\S+\.\S+$/.test(email) || message.length < 5) {
+      err.textContent = "Please enter your name, a valid email and your message.";
+      return;
+    }
+    if (ADMIN_EMAIL.indexOf("YOUR-ADMIN") === 0) {
+      err.textContent = "The admin email is not set up yet.";
+      return;
+    }
+    err.textContent = "";
+
+    fetch("https://formsubmit.co/ajax/" + ADMIN_EMAIL, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Accept: "application/json" },
+      body: JSON.stringify({
+        name: name,
+        email: email,
+        topic: topic,
+        message: message,
+        _subject: "FRUITÉ website question: " + topic,
+        _template: "table"
+      })
+    })
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        if (d.success === true || d.success === "true") {
+          e.target.reset();
+          toast("Thank you! Your message was sent to our team.");
+        } else {
+          throw new Error("not sent");
+        }
+      })
+      .catch(function () {
+        err.textContent = "Sorry, the message could not be sent. Please email us directly at " + ADMIN_EMAIL + ".";
+      });
+  });
